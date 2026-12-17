@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "296157876199",
+    "project_id": "fir-siswarepo",
+    "storage_bucket": "fir-siswarepo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:296157876199:android:d3d5b7c75dda46d6ec3742",
+        "android_client_info": {
+          "package_name": "com.example.firebaseapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCirVnUD7O6s-Efwr2Lgv902wM8ut3soME"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
